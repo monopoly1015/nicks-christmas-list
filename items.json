@@ -1,0 +1,38 @@
+{
+  "title": "Nicks Christmas List",
+  "year": 2026,
+  "items": [
+    {
+      "name": "IZOD Saltwater Flat Front Chino Pant, Straight",
+      "url": "https://izod.com/products/ff-sltwr-pant-strt-46izagc00r-101?variant=47600925868237",
+      "image": "images/izod-saltwater-chino-silver-birch.jpg",
+      "price": "$29.99",
+      "compareAt": "$70.00",
+      "color": "Silver Birch",
+      "size": "32 waist / 30 length",
+      "inStock": true,
+      "note": "Straight fit, flat front, stretch fabric with a saltwater wash. Machine washable. Rated 4.9 from 16 reviews on IZOD.",
+      "details": [
+        "Color: Silver Birch",
+        "Size: 32 waist / 30 length"
+      ]
+    },
+    {
+      "name": "vineyard vines Performance On-The-Go Pants",
+      "url": "https://www.vineyardvines.com/product/mens-pants/on-the-go-pants/1P000005.html?color=250&size=32&dimension=30&pid=192926302563",
+      "image": "images/vv-onthego-pants-khaki.jpg",
+      "price": "$82.80",
+      "compareAt": "$138.00",
+      "color": "Khaki",
+      "size": "32 waist / 30 length",
+      "fit": "Original",
+      "inStock": true,
+      "note": "Original Fit: tailored through the hip and thigh, slim taper from the knee down. Midweight stretch cotton, water-repellent, quick drying, hidden zippered media pocket, machine washable. Rated 4.84 from 1,566 reviews. Sale price is 40% off as marked; the site said that Cyber Monday offer ends December 1, 2026 at 11:59 PM PT.",
+      "details": [
+        "Fit: Original",
+        "Color: Khaki",
+        "Size: 32 waist / 30 length"
+      ]
+    }
+  ]
+}
