@@ -78,6 +78,20 @@
         "Color: Black",
         "Size: M"
       ]
+    },
+    {
+      "name": "Nike Calm 2.0 Men's Slides",
+      "url": "https://www.nike.com/t/calm-2-mens-slides-IC47u696/IB0183-001",
+      "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/540232d9-c4d9-464c-9877-05eb4d48fec8/NIKE+CALM+SLIDE+2.0.png",
+      "price": "$55",
+      "color": "Black/Black/Black",
+      "size": "Men's 8",
+      "inStock": true,
+      "note": "Nike.com. Soft supportive foam slide. Checked Dec 1, 2026: Black/Black/Black (IB0183-001), men's size 8, $55 regular price, in stock for shipping.",
+      "details": [
+        "Color: Black/Black/Black",
+        "Size: Men's 8"
+      ]
     }
   ]
 }
