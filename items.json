@@ -33,6 +33,51 @@
         "Color: Khaki",
         "Size: 32 waist / 30 length"
       ]
+    },
+    {
+      "name": "Aeropostale Slim Premium Air Jean",
+      "url": "https://www.aeropostale.com/slim-premium-air-jean/64181044.html?color=962",
+      "price": "see link",
+      "color": "Medium Wash",
+      "size": "30x30",
+      "note": "Price, stock, and photo: see link. This product page did not load when checked on Dec 1, 2026, so those details were not filled in.",
+      "details": [
+        "Color: Medium Wash",
+        "Size: 30x30",
+        "Price: see link",
+        "Stock: see link",
+        "Photo: see link"
+      ]
+    },
+    {
+      "name": "DKNY Men's Lightweight Modern Fit Wrinkle Resistant Performance Dress Pant",
+      "url": "https://ewirelessgear.com/products/dkny-mens-lightweight-modern-fit-wrinkle-resistant-performance-dress-pant?variant=52814419427604",
+      "image": "https://cdn.shopify.com/s/files/1/1770/5691/files/1_1784222102_23f9cfef.jpg?v=1789136294",
+      "price": "$22.99",
+      "compareAt": "$39.99",
+      "color": "Black",
+      "size": "32x32",
+      "inStock": true,
+      "note": "Sold by Ewirelessgear, a reseller, not an official DKNY store. Modern fit, stretch performance fabric, wrinkle-resistant. Checked Dec 1, 2026: Black 32x32 listed in stock at $22.99 (regular $39.99).",
+      "details": [
+        "Color: Black",
+        "Size: 32x32",
+        "Seller: Ewirelessgear"
+      ]
+    },
+    {
+      "name": "Men's Stretch Woven Shorts 7\" - All In Motion",
+      "url": "https://www.target.com/p/men-39-s-stretch-woven-shorts-7-34-all-in-motion-8482-black-solid-m/-/A-89390386",
+      "image": "https://target.scene7.com/is/image/Target/GUEST_87f8595d-2f22-44a1-b59c-d33ff4284da1",
+      "price": "$25.00",
+      "color": "Black",
+      "size": "M",
+      "inStock": true,
+      "note": "Target. 7-inch inseam, adjustable waistband, side pocket. Checked Dec 1, 2026: Black size M (item A-89390386) is $25.00 regular price, not on sale. Shipping shows in stock.",
+      "details": [
+        "Color: Black",
+        "Size: M"
+      ]
     }
   ]
 }
