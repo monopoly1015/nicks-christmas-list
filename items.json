@@ -5,7 +5,7 @@
     {
       "name": "IZOD Saltwater Flat Front Chino Pant, Straight",
       "url": "https://izod.com/products/ff-sltwr-pant-strt-46izagc00r-101?variant=47600925868237",
-      "image": "images/izod-saltwater-chino-silver-birch.jpg",
+      "image": "https://izod.com/cdn/shop/files/IZAGC00R_101_a.jpg?v=1714506029&width=800",
       "price": "$29.99",
       "compareAt": "$70.00",
       "color": "Silver Birch",
@@ -20,7 +20,7 @@
     {
       "name": "vineyard vines Performance On-The-Go Pants",
       "url": "https://www.vineyardvines.com/product/mens-pants/on-the-go-pants/1P000005.html?color=250&size=32&dimension=30&pid=192926302563",
-      "image": "images/vv-onthego-pants-khaki.jpg",
+      "image": "https://www.vineyardvines.com/on/demandware.static/-/Sites-vineyardvines-master/default/dw7c737650/images/2025/1P000005_250_LD_0236_F.jpg",
       "price": "$82.80",
       "compareAt": "$138.00",
       "color": "Khaki",
